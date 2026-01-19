@@ -1,8 +1,8 @@
 class Xgo < Formula
   desc "AI-native programming language that integrates software engineering"
   homepage "https://xgo.dev/"
-  url "https://github.com/goplus/xgo/archive/refs/tags/v1.5.3.tar.gz"
-  sha256 "af10b9e8d3980e4c4f4b9bf3d341e3d1dd72d1324ca26825b360c3ce865b7da0"
+  url "https://github.com/goplus/xgo/archive/refs/tags/v1.6.0.tar.gz"
+  sha256 "11b2389f189d74843b441f4fc9ebcbb36b0ee5e3787e72db5189af8de2f6b39b"
   license "Apache-2.0"
   head "https://github.com/goplus/xgo.git", branch: "main"
 
